@@ -1,0 +1,21 @@
+
+{
+  "id": 124344001,
+  "category": {
+    "id": 1,
+    "name": "string"
+  },
+  "name": "doggie",
+  "photoUrls": [],
+  "tags": [
+    {
+      "id": 1,
+      "name": "vacinado"
+    },
+    {
+      "id": 9,
+      "name": "vermifugado"
+    }
+  ],
+  "status": "available"
+}

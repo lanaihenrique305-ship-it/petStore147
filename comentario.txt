@@ -1,0 +1,29 @@
+Teste de API / serviços / Integraçao de Sistemas
+
+o que é uma API?
+Interface de comunicaçao de processamento entra aplicaçãoes/Sistemas
+
+Tipos de API:
+-web serviços: xmL --> (Cosultar preço e prazo)
+- REST/RESTfull: json --> IFood, uber
+
+
+Tipos de documentaçao
+- Nenhuma
+- Manual 
+- Manual convertida/traduzida
+-documentaçao automática (Swgger)
+
+Como faremos aqui curso?
+- Realizar testes direto swegger (quase dizer que é Manual)
+-Realizar testes via postman (quase dizer que é por configuração)
+- Realizar testes via playwright (por programação)
+
+opreção básica de uma entidade
+(c) Create - Incluir   API (foco em teste)
+(R) Read   - Cosultar    Get
+(U) Updade - Atualizar   Put
+(D) Delete - Excluir   Delete
+Além disso no playwright,  faremos támbem:
+-DDT-Data Driven Tests (usar uma massa de testes^: csv,json) --> Json dinÂminico
+-ExtraçÃo de token e simulaçao de uso
